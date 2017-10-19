@@ -11,3 +11,21 @@ L’application que nous avons décidée de faire est un site internet où il se
 * Liste de jeux auxquels l’utilisateur a déjà jouer
 
 L’utilisateur aura aussi la possibilité de créer ces propres listes qui seront soit publique ou privée.
+
+## API Steam
+Le site se basera sur l’API Steam pour récupérer des informations sur l’utilisateur ainsi que sur les jeux. Donc l’utilisateur devra se connecter à travers son compte Steam sur le site pour pouvoir récupérer des informations sur le joueur. Comme la bibliothèque de jeux, le temps passé sur les jeux, les succès, etc…
+
+## Abonnements
+Un système d’abonnements sera mis en place pour permettre aux utilisateurs de suivre l’activité d’autre utilisateurs. Il sera également possible de voir les listes des autres utilisateurs ainsi que leurs commentaires.
+
+## Statistiques
+Une page de statistiques sera disponible qui se basera sur la liste des jeux jouer.
+
+# Objectifs
+## Primaires
+* Gestion de la connexion avec Steam et de l'API
+* Gestion des listes
+
+## Secondaires
+* Gestion des abonnements
+* Statistiques
