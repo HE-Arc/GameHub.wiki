@@ -9,4 +9,5 @@ L’application que nous avons décidée de faire est un site internet où il se
 2 listes seront de base à la créations d’un compte :
 * Liste de jeux auxquels l’utilisateur désire jouer
 * Liste de jeux auxquels l’utilisateur a déjà jouer
+
 L’utilisateur aura aussi la possibilité de créer ces propres listes qui seront soit publique ou privée.
